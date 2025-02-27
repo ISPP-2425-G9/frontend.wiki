@@ -99,10 +99,6 @@ fix: fix bug in message creation
 <pre><code>FR-01-Implement-user-registration
 BUG-03-Fix-crash-on-login
 </code></pre>
-<p>📌 <strong>Requisitos antes de aprobar una PR:</strong>
-✔ La PR debe tener <strong>revisión por al menos un colaborador</strong>.<br>
-✔ Se deben completar los <strong>tests necesarios</strong> antes de mergear.<br>
-✔ Asegurar que la PR <strong>cumple con la convención de commits</strong>.</p>
 <hr>
 </ol>
 </body>
