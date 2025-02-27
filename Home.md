@@ -96,8 +96,8 @@ fix: fix bug in message creation
 <h2>🔀 <strong>Pull Requests</strong></h2>
 <p>Las <strong>Pull Requests (PRs)</strong> deben seguir el mismo formato que las ramas, utilizando el ID de la historia de usuario o el bug correspondiente.</p>
 <p>📌 <strong>Ejemplo:</strong></p>
-<pre><code>FR-01-Implement-user-registration
-BUG-03-Fix-crash-on-login
+<pre><code>FR-01-implement-user-registration
+BUG-03-fix-crash-on-login
 </code></pre>
 <hr>
 </ol>
