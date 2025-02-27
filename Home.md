@@ -104,17 +104,6 @@ BUG-03 - Fix crash on login
 ✔ Se deben completar los <strong>tests necesarios</strong> antes de mergear.<br>
 ✔ Asegurar que la PR <strong>cumple con la convención de commits</strong>.</p>
 <hr>
-<h2>✅ <strong>Resumen</strong></h2>
-<p>🚀 <strong>Seguimos estas políticas para mantener un flujo de trabajo ordenado y eficiente en GitHub.</strong><br>
-📌 <strong>Usamos GitHub Projects para gestionar tareas, una estructura de branches clara, commits bien formateados y PRs organizadas.</strong></p>
-<hr>
-<p>📌 <strong>¿Cómo agregar esto a la Wiki en GitHub?</strong></p>
-<ol>
-<li>Entra a tu repositorio en <strong>GitHub</strong>.</li>
-<li>Ve a la pestaña <strong>Wiki</strong>.</li>
-<li>Haz clic en <strong>"Create the first page"</strong> (si aún no tienes una wiki).</li>
-<li>Copia y pega este contenido.</li>
-<li>Guarda los cambios y publícalo. 🚀</li>
 </ol>
 </body>
 </html>
