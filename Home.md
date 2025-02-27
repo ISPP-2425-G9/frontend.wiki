@@ -1,8 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Aquí tienes la documentación para la <strong>Wiki de GitHub</strong> con las políticas de trabajo que mencionaste. Puedes copiar este contenido y agregarlo a la wiki en tu repositorio. 🚀</p>
-<hr>
-<h3>📖 <strong>Políticas de Trabajo en GitHub</strong></h3>
+<h3>📖 <strong>Políticas de Trabajo</strong></h3>
 <p>📌 <strong>Objetivo:</strong><br>
 Garantizar una correcta gestión de cambios e incidencias mediante una estructura organizada de <strong>issues, branches, commits, pull requests y GitHub Projects</strong>.</p>
 <hr>
