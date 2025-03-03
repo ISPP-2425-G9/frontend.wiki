@@ -1,12 +1,12 @@
-<h3>📖 <strong>Políticas de Trabajo</strong></h3>
+<h3>📖 <strong>Políticas de trabajo</strong></h3>
 <p>📌 <strong>Objetivo:</strong><br>
 Garantizar una correcta gestión de cambios e incidencias mediante una estructura organizada de <strong>issues, branches, commits, pull requests y GitHub Projects</strong>.</p>
 <hr>
 <h2>🛠 <strong>Issues</strong></h2>
 <p>Para una correcta gestión de cambios e incidencias, utilizaremos diferentes plantillas (<code inline="">.md</code> y <code inline="">.yml</code>) para la creación de historias de usuario, solicitudes de cambio e incidencias.</p>
-<h3><strong>1.1. User Stories Template</strong></h3>
+<h3><strong>1.1. User stories template</strong></h3>
 <p>📌 <strong>Formato:</strong> Archivo <code inline="">.md</code> con la siguiente información:</p>
-<h4>📝 <strong>Formato de la Historia de Usuario</strong></h4>
+<h4>📝 <strong>Formato de la historia de usuario</strong></h4>
 <ul>
 <li><strong>Título:</strong> <code inline="">&lt;IR-XX&gt; &lt;Título de la historia de usuario&gt;</code></li>
 <li><strong>Tabla con los siguientes campos:</strong>
@@ -21,10 +21,10 @@ Garantizar una correcta gestión de cambios e incidencias mediante una estructur
 </ul>
 </li>
 </ul>
-<h3><strong>1.2. Issue Template</strong></h3>
+<h3><strong>1.2. Issue template</strong></h3>
 <p>Se utilizará la plantilla <strong>Issue template</strong> para aquellas tareas que no correspondan a una historia de usuario específica.<br>
 📌 <strong>Debe incluir una pequeña descripción aclaratoria.</strong></p>
-<h3><strong>1.3. Bug Report</strong></h3>
+<h3><strong>1.3. Bug report</strong></h3>
 <p>Para la gestión de <strong>bugs o errores en la aplicación</strong>, utilizaremos la plantilla <strong>Bug Report Template</strong>, la cual deberá incluir:</p>
 <ul>
 <li><strong>📌 Descripción del problema</strong></li>
@@ -38,17 +38,18 @@ Garantizar una correcta gestión de cambios e incidencias mediante una estructur
 <h2>📌 <strong>Projects</strong></h2>
 <p>Para un correcto seguimiento de todas las <strong>issues</strong>, utilizamos <strong>GitHub Projects</strong> con un <strong>Kanban</strong> que contiene las siguientes propiedades:</p>
 <ul>
-<li><strong>Estado:</strong> <code inline="">Backlog</code>, <code inline="">Ready</code>, <code inline="">In Progress</code>, <code inline="">In Review</code>, <code inline="">Done</code></li>
+<li><strong>Estado:</strong> <code inline="">Backlog</code>, <code inline="">Ready</code>, <code inline="">In Progress</code>, <code inline="">In review</code>, <code inline="">Done</code></li>
 <li><strong>Sprint:</strong> <code inline="">Sprint 1</code>, <code inline="">Sprint 2</code>, <code inline="">Sprint 3</code></li>
 <li><strong>Tamaño:</strong> <code inline="">XS</code>, <code inline="">S</code>, <code inline="">M</code>, <code inline="">L</code>, <code inline="">XL</code></li>
 <li><strong>Deadline:</strong> (Fecha límite)</li>
 </ul>
 <hr>
-<h2>🌱 <strong>Branching (Estructura de Ramas)</strong></h2>
+<h2>🌱 <strong>Branching (Estructura de ramas)</strong></h2>
 <p>La estructura de ramas en el repositorio seguirá esta jerarquía:</p>
 <ul>
-<li><code inline="">main</code> → <strong>Rama de producción</strong></li>
-<li><code inline="">release</code> → <strong>Rama de lanzamiento</strong></li>
+<li><code inline="">production</code> → <strong>Rama de producción</strong></li>
+<li><code inline="">pre-production</code> → <strong>Rama de pre-producción</strong></li>
+<li><code inline="">release</code> → <strong>Rama de versionados</strong></li>
 <li><code inline="">develop</code> → <strong>Rama de desarrollo</strong></li>
 <li><strong>Ramas de trabajo</strong> → Para cada <strong>historia de usuario</strong> o <strong>corrección de bug</strong>.</li>
 </ul>
@@ -68,7 +69,7 @@ BUG-01-crash-failure
 </code></pre>
 <hr>
 <h2>📝 <strong>Commits</strong></h2>
-<p>Los commits seguirán el estándar <strong>Conventional Commits</strong>:</p>
+<p>Los commits seguirán el estándar <strong>Conventional commits</strong>:</p>
 <p><strong>Formato:</strong></p>
 <pre><code class="language-bash">&lt;tipo&gt;: &lt;verbo imperativo&gt; &lt;descripción&gt;
 </code></pre>
